@@ -49,6 +49,6 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 <br>
 <br>
 
-<img src="https://64.media.tumblr.com/e032fe2c7a63aac1bd78f3af3408fa57/0fb98965a20c257c-22/s2048x3072/19c7ac0b5645431efd9297492795c2f06709eeb8.png">
+<img width="100%" src="https://64.media.tumblr.com/e032fe2c7a63aac1bd78f3af3408fa57/0fb98965a20c257c-22/s2048x3072/19c7ac0b5645431efd9297492795c2f06709eeb8.png">
 
 </div>
