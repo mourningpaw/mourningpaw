@@ -4,7 +4,7 @@
 
 ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 
-<img width="400" src="https://github.com/mourningpaw/mourningpaw/blob/main/gifs/RE8%20header%20ver.gif?raw=true">
+<img src="https://github.com/mourningpaw/mourningpaw/blob/main/gifs/RE8%20header%20ver.gif?raw=true">
 
 ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 
