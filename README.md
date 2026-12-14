@@ -18,8 +18,9 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 </div>
 
 <div align="center">
-placeholder, links
+<a href="https://en.pronouns.page/@mourningpaw">𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞</a>
 
+<br>
 <br>
 
 <table><tr><td>placeholder, dni int stuff  
