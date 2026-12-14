@@ -18,15 +18,14 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 </div>
 
 <div align="center">
-<a href="https://en.pronouns.page/@mourningpaw">𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞</a>
-
-<br>
-<br>
-
 <table><tr><td>placeholder, dni int stuff  
   <details><summary>placeholder expansions</summary>
 </td></tr></table>
 
+<br>
+
+<a href="https://en.pronouns.page/@mourningpaw">𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞</a>
+  
 </div>
 
 <br clear="center">
