@@ -46,9 +46,11 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
     
 <br>
 <br>
-    
+<hr>
   </details>
 </td></tr></table>
+<br>
+<br>
 
 <br>
   
@@ -68,7 +70,7 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 
 <br>
 <br>
-
+<hr>
 </details>
 </td></tr></table>
 
