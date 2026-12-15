@@ -23,17 +23,17 @@ If you tolerate or justify any of the above feel free to block me
 <br>
 
 <table><tr><td>𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬
- <details><summary>┆ Tone tags</summary><br>
+ <details><summary>┆ Use tone tags</summary><br>
   I may struggle to discern tone through text. Please do use tone tags when possible :)
  </details>
 
 <details>
- <summary>┆ Tone deafness</summary><br>
+ <summary>┆ No tone deafness</summary><br>
     I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
 </details>
 
 <details>
- <summary>┆ Respect</summary><br>
+ <summary>┆ Be respectful</summary><br>
  Respect goes both ways! Just be disciplined and respectful and you'll be treated the same :)
 
 <br>
