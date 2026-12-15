@@ -33,8 +33,7 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 
 <div align="center">
 <table><tr><td>𝐃𝐍𝐈
-  <details><summary>┆ Basic DNI criteria</summary><br>
-    https://basic-dni.crd.co/
+  <details><summary>┆ Basic DNI criteria https://basic-dni.crd.co/</summary><br>
     <br>
      Do note that for the record that equally immoral in principle does not equate to equally immoral in action.
     <br>
