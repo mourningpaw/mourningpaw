@@ -18,8 +18,22 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 </div>
 
 <div align="center">
-<table><tr><td>placeholder, dni int stuff  
-  <details><summary>placeholder expansions</summary>
+<table><tr><td>𝐃𝐍𝐈
+  <details><summary>Basic DNI criteria</summary><br>
+    https://basic-dni.crd.co/
+    <br>
+     Do note that for the record that equally immoral in principle does not equate to equally immoral in action.
+    <br>
+    I also want to clarify that racism in both sides are both equally bad in principle and that no amount of oppression nor scope of it in action will absolve people of racist beliefs.
+    <br>
+    This also goes for misogynistic and misandrist beliefs. Misogyny may be prevalent in society but it doesn't mean that misandry does not exist. Furthermore, dismissing the toxic beliefs of what a man should be only because a woman has it worse does not aid in abolishing misogyny. This is then to say that sexism in general should be abolished for the reason that both men and women are affected by what the patriarchy expects both gender roles to act.
+    Feminism is established to give women the same opportunities that a man has in society, not to put women on a pedestal and treating men as subservient to women.
+  </details>
+  
+  <details>
+    <summary>Tone deafness</summary><br>
+    I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to mere comedy undermines the weight of how these said issues affect us.
+  
 </td></tr></table>
 
 <br>
