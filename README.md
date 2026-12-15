@@ -43,6 +43,10 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
     <br>
     This also goes for misogynistic and misandrist beliefs. Misogyny may be prevalent in society but it doesn't mean that misandry does not exist. Furthermore, dismissing the toxic beliefs of what a man should be only because a woman has it worse does not aid in abolishing misogyny. This is then to say that sexism in general should be abolished for the reason that both men and women are affected by what the patriarchy expects both gender roles to act.
     Feminism is established to give women the same opportunities that a man has in society, not to put women on a pedestal and treating men as subservient to women.
+    
+<br>
+<br>
+    
   </details>
 </td></tr></table>
 
@@ -61,6 +65,10 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 <details>
  <summary>┆ Respect</summary><br>
  Respect goes both ways! Just be disciplined and respectful and you'll be treated the same :)
+
+<br>
+<br>
+
 </details>
 </td></tr></table>
 
