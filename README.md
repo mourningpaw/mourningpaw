@@ -30,11 +30,6 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
     This also goes for misogynistic and misandrist beliefs. Misogyny may be prevalent in society but it doesn't mean that misandry does not exist. Furthermore, dismissing the toxic beliefs of what a man should be only because a woman has it worse does not aid in abolishing misogyny. This is then to say that sexism in general should be abolished for the reason that both men and women are affected by what the patriarchy expects both gender roles to act.
     Feminism is established to give women the same opportunities that a man has in society, not to put women on a pedestal and treating men as subservient to women.
   </details>
-  
-  <details>
-    <summary>Tone deafness</summary><br>
-    I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
-  </details>
 </td></tr></table>
 
 <br>
@@ -43,6 +38,11 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
  <details><summary>Tone tags</summary><br>
   I struggle to discern tone through text. Please do use tone tags when possible :)
  </details>
+
+<details>
+    <summary>Tone deafness</summary><br>
+    I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
+</details>
 </td></tr></table>
 
 <br>
