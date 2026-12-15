@@ -35,6 +35,7 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
     <summary>Tone deafness</summary><br>
     I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
   </details>
+</td></tr></table>
 
 <br>
   
