@@ -49,11 +49,10 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 <hr>
   </details>
 </td></tr></table>
+
 <br>
 <br>
 
-<br>
-  
 <table><tr><td>𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬
  <details><summary>┆ Tone tags</summary><br>
   I may struggle to discern tone through text. Please do use tone tags when possible :)
