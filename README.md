@@ -47,6 +47,7 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 <br>
 <br>
 <hr>
+If you tolerate or justify any of the above feel free to block me
   </details>
 </td></tr></table>
 
