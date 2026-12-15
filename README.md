@@ -54,8 +54,13 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
  </details>
 
 <details>
-    <summary>Tone deafness</summary><br>
+ <summary>Tone deafness</summary><br>
     I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
+</details>
+
+<details>
+ <summary>Respect</summary><br>
+ Respect goes both ways! Just be disciplined and respectful and you'll be treated the same :)
 </details>
 </td></tr></table>
 
