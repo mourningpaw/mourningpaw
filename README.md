@@ -36,7 +36,7 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
   
 <table><tr><td>𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬
  <details><summary>Tone tags</summary><br>
-  I struggle to discern tone through text. Please do use tone tags when possible :)
+  I may struggle to discern tone through text. Please do use tone tags when possible :)
  </details>
 
 <details>
