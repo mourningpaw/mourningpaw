@@ -33,7 +33,7 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 
 <div align="center">
 <table><tr><td>𝐃𝐍𝐈
-  <details><summary>Basic DNI criteria</summary><br>
+  <details><summary>┆ Basic DNI criteria</summary><br>
     https://basic-dni.crd.co/
     <br>
      Do note that for the record that equally immoral in principle does not equate to equally immoral in action.
@@ -49,17 +49,17 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 <br>
   
 <table><tr><td>𝐁𝐨𝐮𝐧𝐝𝐚𝐫𝐢𝐞𝐬
- <details><summary>Tone tags</summary><br>
+ <details><summary>┆ Tone tags</summary><br>
   I may struggle to discern tone through text. Please do use tone tags when possible :)
  </details>
 
 <details>
- <summary>Tone deafness</summary><br>
+ <summary>┆ Tone deafness</summary><br>
     I do not tolerate jokes about catastrophes in our real world. Issues--whether it be political, societal, etc--are not for people to humour. To treat it as such and reduce it to a mere comedy undermines the weight of how these said issues affect us.
 </details>
 
 <details>
- <summary>Respect</summary><br>
+ <summary>┆ Respect</summary><br>
  Respect goes both ways! Just be disciplined and respectful and you'll be treated the same :)
 </details>
 </td></tr></table>
