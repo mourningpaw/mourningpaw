@@ -14,8 +14,17 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 
 <br>
 <br>
+  
+${{\color{#6c5f4d} ⸝⸝⸝}}$
+[𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞](https://en.pronouns.page/@mourningpaw)
+
+<br>
+
+<img width="300" src="https://raw.githubusercontent.com/mourningpaw/mourningpaw/refs/heads/main/gifs/Donna%20calcification.gif">
 
 </div>
+
+<br>
 
 <div align="center">
 <table><tr><td>𝐃𝐍𝐈
@@ -45,11 +54,6 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 </details>
 </td></tr></table>
 
-<br>
-  
-${{\color{#6c5f4d} ⸝⸝⸝}}$
-[𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞](https://en.pronouns.page/@mourningpaw)
-
 </div>
 
 <br clear="center">
@@ -61,12 +65,6 @@ ${{\color{#6c5f4d} ⸝⸝⸝}}$
 
 <br>
 <br>
-
-<div align="center">
-
-${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
-
-<img width="300" src="https://raw.githubusercontent.com/mourningpaw/mourningpaw/refs/heads/main/gifs/Donna%20calcification.gif">
 
 ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 
