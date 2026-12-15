@@ -23,11 +23,10 @@ ${\textsf{\color{#6a645c}┈┈┈┈┈┈┈┈}}$
 </td></tr></table>
 
 <br>
-
-<p align="center">
   
-${\color{#6c5f4d}}$
+${{\color{#6c5f4d} ⸝⸝⸝}}$
 <a href="https://en.pronouns.page/@mourningpaw">𝐌𝐲 𝐩𝐫𝐨𝐧𝐨𝐮𝐧𝐬.𝐩𝐚𝐠𝐞</a>
+
 
 </div>
 
